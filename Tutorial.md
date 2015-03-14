@@ -1,4 +1,4 @@
-This is a tutorial on using `daslc`, our verifying compiler for DASL programs. Make sure you have [downloaded and compiled](https://code.google.com/p/mcda/source/checkout) `daslc`. We also assume that environment variables `MCDA_ROOT`, `ACE_ROOT`, `MADARA_ROOT`, `LD_LIBRARY_PATH`, `PATH`, `VREP_MCDA_ROOT` are properly set according to [INSTALL.txt](https://code.google.com/p/mcda/source/browse/INSTALL.txt). Also, download [CBMC](http://www.cprover.org/cbmc) (version 4.7 or later) and ensure that `cbmc` is on your `PATH`. This has been tested on Kubuntu 13.10 and 14.04 64 bit, but should work for other platforms supported by MCDA (e.g., Windows 7) with appropriate change in commands.
+This is a tutorial on using `daslc`, our verifying compiler for DASL programs. Make sure you have [downloaded and compiled](https://github.com/cps-sei/mcda) `daslc`. We also assume that environment variables `MCDA_ROOT`, `ACE_ROOT`, `MADARA_ROOT`, `LD_LIBRARY_PATH`, `PATH`, `VREP_MCDA_ROOT` are properly set according to [INSTALL.txt](https://raw.githubusercontent.com/cps-sei/mcda/master/INSTALL.txt). Also, download [CBMC](http://www.cprover.org/cbmc) (version 4.7 or later) and ensure that `cbmc` is on your `PATH`. This has been tested on Kubuntu 13.10 and 14.04 64 bit, but should work for other platforms supported by MCDA (e.g., Windows 7) with appropriate change in commands.
 
 ### Example 1: Mutual Exclusion
 
@@ -146,12 +146,12 @@ This will produce an executable `tutorial-02`.
 $ mcda-vrep.sh 3 outdir ./tutorial-02 "--id 0 --var_x 0 --var_y 5 --var_xf 9 --var_yf 5" "--id 1 --var_x 5 --var_y 0 --var_xf 5 --var_yf 9" "--id 2 --var_x 0 --var_y 0 --var_xf 8 --var_yf 9"
 ```
 
-The script will start VREP and the three nodes. It will print the files where the output from VREP and the three nodes are saved. Press `Enter` on the terminal where `mcda-vrep.sh` was run to terminate the simulation. Here is a [video](https://code.google.com/p/mcda/source/browse/docs/tutorial/collision-avoidance-quadcopter.avi) of what you can expect to see. By default, the simulation uses the Quadrirotor VREP model. You can also use the Ant model using the following command:
+The script will start VREP and the three nodes. It will print the files where the output from VREP and the three nodes are saved. Press `Enter` on the terminal where `mcda-vrep.sh` was run to terminate the simulation. Here is a [video](https://github.com/cps-sei/mcda/blob/master/docs/tutorial/collision-avoidance-quadcopter.avi) of what you can expect to see. By default, the simulation uses the Quadrirotor VREP model. You can also use the Ant model using the following command:
 
 ```
 $ mcda-vrep.sh 3 outdir ./tutorial-02 "-va --id 0 --var_x 1 --var_y 5 --var_xf 9 --var_yf 5" "-va --id 1 --var_x 5 --var_y 1 --var_xf 5 --var_yf 9" "-va --id 2 --var_x 1 --var_y 1 --var_xf 8 --var_yf 9"
 ```
 
-Here is a [video](https://code.google.com/p/mcda/source/browse/docs/tutorial/collision-avoidance-ant.avi) of what you can expect to see.
+Here is a [video](https://github.com/cps-sei/mcda/blob/master/docs/tutorial/collision-avoidance-ant.avi) of what you can expect to see.
 
 ### Have fun!
